@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decision Pilot IA | Estructuración de Decisiones Razonadas</title>
+    <meta name="description" content="Herramienta para estructurar decisiones complejas y generar prompts de IA con razonamiento crítico.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Decision Pilot <span class="accent">IA</span></h1>
+            <p class="subtitle">Estructura decisiones complejas para obtener recomendaciones razonadas.</p>
+        </header>
+
+        <main>
+            <section class="config-section">
+                <div class="card">
+                    <label for="caso-selector" class="label-heading">1. Selecciona un caso de uso</label>
+                    <select id="caso-selector">
+                        <option value="manual">-- Entrada Manual --</option>
+                        <!-- Los casos se cargarán dinámicamente -->
+                    </select>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <div class="card form-card">
+                    <div class="form-group full-width">
+                        <label for="contexto">Contexto de la situación</label>
+                        <textarea id="contexto" placeholder="Ej: La empresa está perdiendo clientes en el sector X debido a..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="decision">Decisión a tomar</label>
+                        <textarea id="decision" placeholder="Ej: ¿Debemos abrir una nueva sucursal en...?"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="datos">Datos disponibles</label>
+                        <textarea id="datos" placeholder="Ej: Tenemos un presupuesto de 50k, 3 empleados libres..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="restricciones">Restricciones y reglas</label>
+                        <textarea id="restricciones" placeholder="Ej: No podemos gastar más de X, tiempo límite 2 meses..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="riesgo">Riesgo principal</label>
+                        <textarea id="riesgo" placeholder="Ej: La competencia podría reaccionar bajando precios..."></textarea>
+                    </div>
+
+                    <div class="form-actions full-width">
+                        <button id="btn-generar" class="btn btn-primary">
+                            <span>Generar Prompt</span>
+                            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4M11,17V13H7V11H11V7H13V11H17V13H13V17H11Z" /></svg>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="output-section hidden" id="output-area">
+                <div class="card result-card">
+                    <div class="result-header">
+                        <h2>Prompt Generado</h2>
+                        <button id="btn-copiar" class="btn btn-secondary">
+                            <span>Copiar</span>
+                            <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z" /></svg>
+                        </button>
+                    </div>
+                    <div class="prompt-content">
+                        <pre id="prompt-output"></pre>
+                    </div>
+                    <p class="instruction-note">Copia este prompt y pégalo en tu IA favorita (ChatGPT, Claude, Gemini) para obtener tu recomendación.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <p>Desarrollado por erppjr</p>
+                <div class="footer-links">
+                    <a href="#" target="_blank" id="repo-link">GitHub Repository</a>
+                    <span class="separator">|</span>
+                    <span id="authors">erppjr</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data/ejemplos.js"></script>
+    <script src="prompts.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
