@@ -3,7 +3,7 @@
 **Decision Pilot IA** es un ecosistema digital diseñado para el análisis profundo y la toma de decisiones corporativas y académicas de alto impacto. Este sistema no actúa como un generador de texto convencional, sino como un **marco de trabajo estructurado** que obliga al usuario a realizar un ejercicio de reflexión antes de interactuar con modelos de lenguaje de gran escala (LLM).
 
 ## Propuesta de Valor
-El paradigma de "Decision Pilot" se basa en la premisa de que la calidad de la respuesta de una IA es directamente proporcional a la profundidad y estructura del contexto proporcionado. La aplicación sistematiza este proceso mediante la generación de **Prompts de Diseño Estratégico** que fuerzan el razonamiento crítico, la evaluación de riesgos y el análisis de alternativas.
+El paradigma de "Decision Pilot" se basa en la premisa de que la calidad de la respuesta de una IA es directamente proporcional a la profundidad y estructura del contexto proporcionado. La aplicación sistematiza este proceso mediante la gedsdsneración de **Prompts de Diseño Estratégico** que fuerzan el razonamiento crítico, la evaluación de riesgos y el análisis de alternativas.
 
 ## Áreas de Aplicación Integradas
 El sistema incluye cuatro escenarios de alta complejidad técnica y ética:
