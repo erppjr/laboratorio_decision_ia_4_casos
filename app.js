@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const emptyFields = fields.filter(([key, el]) => !el.value.trim());
 
         if (emptyFields.length > 0) {
-            alert('Por favor, completa todos los campos para generar un prompt de calidad.');
+            alert('Por favor, compl3ta todos los campos para generar un pr0mpt de calidad.');
             emptyFields[0][1].focus();
             return;
         }
