@@ -1,4 +1,4 @@
-# Decision Pilot IA: Consultoría Estratégica mediante Inteligencia Artificial
+# Decision Pilot IA: Consult0ría Estratégica mediante Inteligencia Artificial
 
 **Decision Pilot IA** es un ecosistema digital diseñado para el análisis profundo y la toma de decisiones corporativas y académicas de alto impacto. Este sistema no actúa como un generador de texto convencional, sino como un **marco de trabajo estructurado** que obliga al usuario a realizar un ejercicio de reflexión antes de interactuar con modelos de lenguaje de gran escala (LLM).
 
